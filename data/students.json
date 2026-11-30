@@ -1,0 +1,27 @@
+[
+  {
+    "student_id": "S001",
+    "name": "Subash Tiwari",
+    "completed": [
+      "CS101",
+      "MA101"
+    ],
+    "registered": []
+  },
+  {
+    "student_id": "S002",
+    "name": "Pratik Shrestha",
+    "completed": [
+      "CS101",
+      "CS102",
+      "CS201"
+    ],
+    "registered": []
+  },
+  {
+    "student_id": "S003",
+    "name": "Mausham Yadav",
+    "completed": [],
+    "registered": []
+  }
+]
